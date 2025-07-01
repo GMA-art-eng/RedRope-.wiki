@@ -1,0 +1,22 @@
+Welcome to the RedRope- wiki!
+# RC Programming Language
+
+RC (Ropecode) is a mobile-first, eco-friendly, declarative language for building PWA, APK, iOS, and web apps. Designed by GMA (Gauthami Aadhavan), RC simplifies AI, UI, and platform logic.
+
+## Features
+- 🌍 One codebase for all platforms
+- 🧠 Built-in AI support
+- 🎨 UI design with tags
+- 🔐 Simple authentication
+- ⚡ Turbo deployment
+
+## Example
+```rc
+<RC>
+  <RCODE>
+    <GMA>RC<GMA></GMA>
+    <MDL>
+      RC<PWA><ONLINE>\<MDL>
+    </MDL>
+  </RCODE>
+</RC>
